@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imporia - Jasa Impor Barang Fleksibel & Dukungan Pemula</title>
+    <style>
+        /* Gaya CSS dasar agar tata letak terlihat jelas. Anda bisa memindahkannya ke file .css terpisah nanti. */
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; }
+        .container { width: 100%; margin: auto; overflow: hidden; padding: 20px 0; }
+        header { background: #0056b3; color: white; padding-top: 30px; min-height: 70px; border-bottom: #0a448f 3px solid; }
+        header a { color: white; text-decoration: none; text-transform: uppercase; font-size: 16px; }
+        header ul { padding: 0; list-style: none; }
+        header li { display: inline; padding: 0 20px 0 20px; }
+        .hero { background: #e4e4e4; padding: 50px 0; text-align: center; }
+        .image-placeholder { 
+            background: #ccc; 
+            padding: 20px; /* Kurangi padding agar area gambar lebih besar */
+            text-align: center; 
+            border: 1px solid #aaa; 
+            margin-bottom: 20px; 
+            height: 300px; /* UBAH: Tingkatkan tinggi dari 300px menjadi 400px */
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            width: 100%; /* Pastikan lebar 100% dari container */
+            box-sizing: border-box; /* Pastikan padding tidak menambah lebar total */
+        }
+        /* ... kode CSS lainnya ... */
+        .section { padding: 20px 0; border-bottom: 1px solid #eee; }
+        .flex-container { display: flex; justify-content: space-around; }
+        .flex-item { flex-basis: 30%; padding: 15px; background: #f4f4f4; text-align: center; }
+        footer { background: #333; color: white; text-align: center; padding: 20px 0; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1 style="margin-left: 50px;">Imporia</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Profil</a></li>
+                    <li><a href="subLinks/about.html">Tentang Kami</a></li>
+                    <li><a href="subLinks/contact.html">Kontak</a></li>
+                    <li><a href="subLinks/community_hub.html">Pusat Bantuan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Jasa Impor Barang Internasional</h2>
+            <p>Fleksibel, Terpercaya, dan Mendukung Penuh Importir Pemula di Indonesia.</p>
+            <a href="subLinks/contact.html" class="cta-button" style="background: #ff9800; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px;">Mulai Impor Sekarang</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- AREA GAMBAR: Foto Hero/Banner yang menarik, menunjukkan kontainer di pelabuhan atau paket yang tiba. -->
+        <div class="image-placeholder">
+            <img src="img/aerial-view-container-cargo-ship-sea.jpg">
+        </div>
+    </div>
+
+    <section class="section container">
+        <h3>Tentang Imporia</h3>
+        <p>Imporia hadir untuk mendobrak hambatan dalam perdagangan internasional. Kami memahami bahwa proses impor bisa rumit, terutama bagi yang baru memulai. Fokus utama kami adalah menyediakan layanan <strong>impor dengan kuantitas fleksibel</strong>—memungkinkan Anda mengimpor mulai dari sampel produk hingga muatan kontainer penuh (FCL & LCL) tanpa kerumitan birokrasi.</p>
+    </section>
+
+    <section class="section container">
+        <h3>Keunggulan Kami</h3>
+        <div class="flex-container">
+            <div class="flex-item">
+                <!-- AREA GAMBAR: Ikon/Ilustrasi Fleksibilitas Kuantitas -->
+                <div class="image-placeholder" style="height: 100px;">
+               <h1>Felexible Quantity</h1>
+                </div>
+                <h4>Kuantitas Fleksibel</h4>
+                <p>Tidak ada minimum order yang membebani. Kami melayani pengiriman LCL (Less than Container Load) yang ekonomis untuk skala kecil.</p>
+            </div>
+            <div class="flex-item">
+                <!-- AREA GAMBAR: Ikon/Ilustrasi Dukungan/Mentoring -->
+                <div class="image-placeholder" style="height: 100px;">
+                  <H1>Fast Service</H1>
+                </div>
+                <h4>Dukungan Penuh Pemula</h4>
+                <p>Panduan A-Z. Tim kami siap mendampingi Anda memahami bea cukai, dokumen, dan regulasi impor Indonesia.</p>
+            </div>
+            <div class="flex-item">
+                <!-- AREA GAMBAR: Ikon/Ilustrasi Transparansi/Keamanan -->
+                 
+                <div class="image-placeholder" style="height: 100px;">
+                    <H1>Easy and Safe Import</H1>
+                </div>
+                <h4>Transparansi Biaya</h4>
+                <p>Tidak ada biaya tersembunyi. Kami menyediakan rincian biaya yang jelas sejak awal pengiriman.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h3>Cara Kerja Kami (Sederhana)</h3>
+        <ol>
+            <li>Konsultasi: Hubungi kami dengan detail barang yang ingin Anda impor.</li>
+            <li>Penawaran: Kami hitung biaya logistik dan bea cukai secara transparan.</li>
+            <li>Pengiriman: Kami jemput barang dari supplier Anda di luar negeri.</li>
+            <li>Penerimaan: Barang sampai dengan aman di depan pintu Anda di Indonesia.</li>
+        </ol>
+    </section>
+    
+    <div class="container">
+        <!-- AREA GAMBAR: Foto Tim Imporia yang ramah atau ilustrasi proses kerja -->
+        <div class="image-placeholder">
+            <img src="img/office_team.jpg"
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Imporia Jasa Impor. Semua hak dilindungi undang-undang.</p>
+            <p>Kontak: info@imporia.com | Tel: (021) 123456</p>
+        </div>
+    </footer>
+
+</body>
+</html>

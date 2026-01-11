@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Imporia</title>
+    <style>
+        /* Gaya CSS minimal agar tata letak terlihat jelas */
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; color: #333; }
+        .container { width: 80%; margin: auto; overflow: hidden; padding: 20px 0; }
+        header { background: #0056b3; color: white; padding-top: 30px; min-height: 70px; border-bottom: #0a448f 3px solid; }
+        header a { color: white; text-decoration: none; text-transform: uppercase; font-size: 16px; }
+        header ul { padding: 0; list-style: none; }
+        header li { display: inline; padding: 0 20px 0 20px; }
+        .section { padding: 20px 0; }
+        footer { background: #333; color: white; text-align: center; padding: 20px 0; margin-top: 20px; }
+        
+        /* Gaya untuk gambar */
+        .team-image {
+            width: 100%;
+            height: auto; /* Mempertahankan rasio aspek gambar asli */
+            max-height: 300px; /* Opsional: batasi ketinggian maksimum agar tidak terlalu besar */
+             /* Memastikan gambar menutupi area tanpa terdistorsi */
+            border-radius: 8px;
+            margin-top: 20px;
+            display: block;
+        }
+
+        /* Gaya placeholder (sebelum Anda memasukkan file gambar yang sebenarnya) */
+        .image-placeholder-div {
+            background: #ccc; 
+            padding: 100px; 
+            text-align: center; 
+            border: 1px solid #aaa; 
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Imporia</h1>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Profil</a></li>
+                    <li><a href="about.html">Tentang Kami</a></li>
+                    <li><a href="contact.html">Kontak</a></li>
+                    <li><a href="community_hub.html">Pusat Bantuan</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container section">
+        <h2>Visi & Misi Kami</h2>
+        <p>Didirikan pada tahun 2015, Imporia berawal dari visi sederhana: membuat proses impor global dapat diakses oleh semua pelaku usaha di Indonesia, dari UMKM hingga korporasi besar. Kami percaya bahwa setiap bisnis berhak mendapatkan akses ke pasar internasional tanpa terbebani oleh kompleksitas logistik.</p>
+        
+        <h3>Tim Kami</h3>
+        <p>Kami memiliki tim ahli bea cukai berlisensi dan spesialis logistik yang berdedikasi untuk memberikan layanan terbaik. Integritas, efisiensi, dan transparansi adalah pilar utama dalam setiap pengiriman yang kami tangani.</p>
+
+        <!-- AREA GAMBAR: Menggunakan tag IMG yang siap diisi -->
+        <!-- Pastikan Anda meletakkan file team_office.jpg di dalam folder /img -->
+        <!-- Saat Anda menambahkan gambar nyata, Anda bisa menghapus div placeholder di bawah ini -->
+        
+        <!-- Placeholder visual (Hapus ini saat gambar sudah ada) -->
+        <div class="image-placeholder-div">
+            <img src="../img/office_team.jpg">
+        </div>
+
+        <!-- Tag gambar yang sebenarnya (Gunakan ini setelah file team_office.jpg tersedia) -->
+        <!-- 
+        <img src="../img/team_office.jpg" alt="Foto Tim Imporia Office" class="team-image">
+        -->
+
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Imporia Jasa Impor. Semua hak dilindungi undang-undang.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
